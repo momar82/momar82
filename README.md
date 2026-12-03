@@ -1,0 +1,81 @@
+<div align="center">
+
+![Dr. Mohammed Salameh — Robotics, SLAM, AI & Embedded Systems](docs/images/profile-banner.png)
+
+# 👋 Hi, I'm Dr. Mohammed Salameh
+
+### PhD in Robotics, SLAM & VSLAM · AI · IoT · Autonomous Systems · STEM Robotics Education
+
+[![RoboSkillsClub](https://img.shields.io/badge/Platform-RoboSkillsClub-FF6B35?style=for-the-badge&logo=robotframework&logoColor=white)](https://roboskillsclub.web.app)
+[![Email](https://img.shields.io/badge/Email-m.omar82%40gmail.com-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:m.omar82@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-%40momar82-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/momar82)
+[![License](https://img.shields.io/badge/Open%20Source-GNU%20GPLv3-10B981?style=for-the-badge)](#)
+
+</div>
+
+---
+
+## 🔬 About Me
+
+I am a robotics scientist, educator, and embedded-systems builder specializing in **Autonomous Navigation, Simultaneous Localization & Mapping (SLAM / VSLAM), Computer Vision, Healthcare IoT, and Embedded ROS 2 Control Systems**.
+
+- 🤖 **Lead Author & Chief Robotics Scientist** at [**RoboSkillsClub**](https://roboskillsclub.web.app) — an interactive Autonomous Mobile Robotics training hub powered by Studica VMX-pi, Titan Quad, and ROS 2.
+- 🏎️ **Team Supervisor** for **Qatar Speeder Team (QST)** in the **WRO Future Engineers** autonomous driving challenge.
+- 🩺 **Applied AI & Medical IoT Builder** — turning Raspberry Pi, ESP32, Computer Vision, and low-cost sensors into real-world assistive and medical devices.
+- 📡 **Open-Source Hardware Advocate** — sharing complete, reproducible hardware + firmware repositories under **GNU GPL-3.0**.
+
+---
+
+## 🛠️ Core Stack & Hardware
+
+<div align="center">
+
+![ROS 2](https://img.shields.io/badge/ROS%202-22314E?style=flat-square&logo=ros&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![MicroPython](https://img.shields.io/badge/MicroPython-2B2728?style=flat-square&logo=micropython&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
+![PlatformIO](https://img.shields.io/badge/PlatformIO-FF7F00?style=flat-square&logo=platformio&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+
+</div>
+
+---
+
+## 🚀 Featured Open-Source Projects
+
+### 📡 Embedded Systems & Wireless Engineering
+| Project | Description | Stack |
+|---|---|---|
+| [**esp32-dual-bt-radio**](https://github.com/momar82/esp32-dual-bt-radio) | Gap-free Wi-Fi Internet Radio to any Bluetooth speaker using a **Dual-ESP32 921600-baud UART RTS/CTS bridge** (+ V1 single-ESP32 reference) | `ESP32` `C++` `Bluetooth A2DP/AVRCP` `PlatformIO` |
+| [**NPK-7-in-1**](https://github.com/momar82/NPK-7-in-1) | Smart-agriculture RS485 Modbus RTU reader for 7-in-1 Soil Moisture, Temp, EC, pH, N, P & K sensors | `Arduino` `RS485` `Modbus RTU` `C++` |
+| [**VLC**](https://github.com/momar82/VLC) | Visible Light Communication (Li-Fi LED & DTMF) optical IoT control system for sustainable smart cities | `Arduino` `Li-Fi` `DTMF / MT8870` `C++` |
+
+### 🤖 Autonomous Robotics & STEM Education
+| Project | Description | Stack |
+|---|---|---|
+| [**RoboSkillsClub**](https://github.com/momar82/RoboSkillsClub) | Interactive Autonomous Mobile Robotics training hub & companion Robot Dashboard for Studica VMX-pi & ROS 2 | `ROS 2` `SLAM` `JavaScript` `Firebase` |
+| [**QSTSS_WRO2024**](https://github.com/momar82/QSTSS_WRO2024) | Qatar Speeder Team (QST) autonomous self-driving vehicle for **WRO Future Engineers** | `Raspberry Pi 5` `360° LiDAR` `ROS 2` `DonkeyCar` |
+| [**micropython-line-follower-pico**](https://github.com/momar82/micropython-line-follower-pico) | Step-by-step STEM curriculum for building an IR line-following & ultrasonic obstacle-avoiding robot | `Raspberry Pi Pico` `MicroPython` `PWM` `I2C LCD` |
+| [**LARIN**](https://github.com/momar82/LARIN) | *Learning Active Robotics in NoteBook* — a tangible programming language for intuitive robot control | `Robotics` `Tangible Programming` `Education` |
+| [**cozmo-controller**](https://github.com/momar82/cozmo-controller) | Real-time Python gamepad/joystick teleoperation interface for the Anki Cozmo robot | `Python` `PyCozmo` `Pygame` `Wi-Fi` |
+
+### 🩺 AI, Computer Vision & Healthcare IoT
+| Project | Description | Stack |
+|---|---|---|
+| [**respiratory-therapy-ai-iot**](https://github.com/momar82/respiratory-therapy-ai-iot) | Smart interactive incentive spirometer using PiCamera color tracking, RFID patient ID & automated Excel analytics | `Raspberry Pi` `OpenCV` `Python` `RFID` |
+| [**PillDispenseBot**](https://github.com/momar82/PillDispenseBot) | RFID-secured automated medication dispenser with servo actuation & real-time Telegram alerts | `Raspberry Pi` `Arduino` `RFID` `Telegram API` |
+| [**Smart-Reading-Assistant**](https://github.com/momar82/Smart-Reading-Assistant) | Wearable assistive reader combining MediaPipe hand-gesture tracking, Tesseract OCR & text-to-speech | `Python` `OpenCV` `MediaPipe` `Tesseract OCR` |
+| [**RaspberryPi-MiScale-WeightDisplay**](https://github.com/momar82/RaspberryPi-MiScale-WeightDisplay) | Real-time Bluetooth LE Xiaomi Mi Scale touchscreen display with visual threshold alerts | `Raspberry Pi` `Python` `BLE` `Tkinter` |
+
+---
+
+## 📫 Connect & Collaborate
+
+- 📧 **Email:** [m.omar82@gmail.com](mailto:m.omar82@gmail.com)
+- 🌐 **Robotics Training Hub:** [roboskillsclub.web.app](https://roboskillsclub.web.app)
+- 💼 **Open to:** Research collaborations in SLAM/VSLAM, Robotics Competitions (WRO), Healthcare IoT, and Embedded AI systems.
