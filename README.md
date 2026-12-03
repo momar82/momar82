@@ -6,7 +6,6 @@
 
 ### PhD in Robotics, SLAM & VSLAM · AI · IoT · Autonomous Systems · STEM Robotics Education
 
-[![RoboSkillsClub](https://img.shields.io/badge/Platform-RoboSkillsClub-FF6B35?style=for-the-badge&logo=robotframework&logoColor=white)](https://roboskillsclub.web.app)
 [![Email](https://img.shields.io/badge/Email-m.omar82%40gmail.com-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:m.omar82@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-%40momar82-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/momar82)
 [![License](https://img.shields.io/badge/Open%20Source-GNU%20GPLv3-10B981?style=for-the-badge)](#)
@@ -19,7 +18,7 @@
 
 I am a robotics scientist, educator, and embedded-systems builder specializing in **Autonomous Navigation, Simultaneous Localization & Mapping (SLAM / VSLAM), Computer Vision, Healthcare IoT, and Embedded ROS 2 Control Systems**.
 
-- 🤖 **Lead Author & Chief Robotics Scientist** at [**RoboSkillsClub**](https://roboskillsclub.web.app) — an interactive Autonomous Mobile Robotics training hub powered by Studica VMX-pi, Titan Quad, and ROS 2.
+- 🤖 **Robotics Educator & Researcher** — creator of [**RoboSkillsClub**](https://github.com/momar82/RoboSkillsClub) for teaching autonomous mobile robotics on Studica VMX-pi, Titan Quad, and ROS 2.
 - 🏎️ **Team Supervisor** for **Qatar Speeder Team (QST)** in the **WRO Future Engineers** autonomous driving challenge.
 - 🩺 **Applied AI & Medical IoT Builder** — turning Raspberry Pi, ESP32, Computer Vision, and low-cost sensors into real-world assistive and medical devices.
 - 📡 **Open-Source Hardware Advocate** — sharing complete, reproducible hardware + firmware repositories under **GNU GPL-3.0**.
@@ -77,5 +76,4 @@ I am a robotics scientist, educator, and embedded-systems builder specializing i
 ## 📫 Connect & Collaborate
 
 - 📧 **Email:** [m.omar82@gmail.com](mailto:m.omar82@gmail.com)
-- 🌐 **Robotics Training Hub:** [roboskillsclub.web.app](https://roboskillsclub.web.app)
 - 💼 **Open to:** Research collaborations in SLAM/VSLAM, Robotics Competitions (WRO), Healthcare IoT, and Embedded AI systems.
