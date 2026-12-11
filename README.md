@@ -18,7 +18,7 @@
 
 I am a robotics scientist, educator, and embedded-systems builder specializing in **Autonomous Navigation, Simultaneous Localization & Mapping (SLAM / VSLAM), Computer Vision, Healthcare IoT, and Embedded ROS 2 Control Systems**.
 
-- 🤖 **Robotics Educator & Researcher** — creator of [**RoboSkillsClub**](https://github.com/momar82/RoboSkillsClub) for teaching autonomous mobile robotics on Studica VMX-pi, Titan Quad, and ROS 2.
+- 🤖 **Robotics Educator & Researcher** — creator of [**RoboSkillsClub**](https://github.com/momar82/RoboSkillsClub) (Studica VMX-pi & ROS 2) and [**Cozmo_ESP32_v1.0**](https://github.com/momar82/Cozmo_ESP32_v1.0) (ESP32 Arduino API + 13-lesson high school STEM robotics curriculum).
 - 🏎️ **Team Supervisor** for **Qatar Speeder Team (QST)** in the **WRO Future Engineers** autonomous driving challenge.
 - 🩺 **Applied AI & Medical IoT Builder** — turning Raspberry Pi, ESP32, Computer Vision, and low-cost sensors into real-world assistive and medical devices.
 - 📡 **Open-Source Hardware Advocate** — sharing complete, reproducible hardware + firmware repositories under **GNU GPL-3.0**.
@@ -47,6 +47,17 @@ I am a robotics scientist, educator, and embedded-systems builder specializing i
 
 ## 🚀 Featured Open-Source Projects
 
+### ⭐ Latest Flagship Project: [**Cozmo_ESP32_v1.0**](https://github.com/momar82/Cozmo_ESP32_v1.0)
+
+[![Cozmo & ESP32 STEM Curriculum Banner](https://raw.githubusercontent.com/momar82/Cozmo_ESP32_v1.0/main/teaching/media/images/stem_course_banner.png)](https://github.com/momar82/Cozmo_ESP32_v1.0)
+
+Control the original **Anki / DDL Cozmo** directly from a standard **ESP32 (`ESP-WROOM-32`)** over Wi-Fi — no phone app, PC, or cloud required. Built around **two main pillars**:
+
+| Pillar | What's Included | Direct Links |
+|---|---|---|
+| **🛠️ Part 1: Technical — Cozmo API for Arduino / ESP32** | Reusable C++ library (`CozmoESP32-v1.0.zip`), **10 Arduino IDE examples**, Dual-Mode `WIFI_AP_STA` **5-Tab Webpage Controller**, 9 actuators + 8 sensors (Motors, Path Odometry, 128×32 OLED, 22 kHz Audio, Backpack & 3-Cube BLE LEDs, Cliff Safety, On-Board Vision), Web OTA & **64/64 protocol unit tests** | [Repository](https://github.com/momar82/Cozmo_ESP32_v1.0) · [Arduino IDE Tutorial](https://github.com/momar82/Cozmo_ESP32_v1.0/blob/main/docs/ARDUINO_IDE_TUTORIAL.md) · [API Reference](https://github.com/momar82/Cozmo_ESP32_v1.0/blob/main/docs/API_REFERENCE.md) · [Functions Guide](https://github.com/momar82/Cozmo_ESP32_v1.0/blob/main/docs/FUNCTIONS_GUIDE.md) |
+| **🎓 Part 2: Teaching Materials — 13 × 90-Min STEM Curriculum** | Complete classroom-ready course with **two differentiated tracks** (**Grade 10 Basic** & **Grade 11 Advanced**), STEM lesson standards (Objectives, Warm-Up, Guided/Advanced Labs, Closing & Exit Tickets), copy-ready C++ code boxes, custom hardware blueprints & **13 animated GIFs** | [Curriculum Hub](https://github.com/momar82/Cozmo_ESP32_v1.0/blob/main/teaching/README.md) · [Start Lesson 01](https://github.com/momar82/Cozmo_ESP32_v1.0/blob/main/teaching/lessons/Lesson_01_Arduino_IDE_Setup.md) · [Capstone Lesson 13](https://github.com/momar82/Cozmo_ESP32_v1.0/blob/main/teaching/lessons/Lesson_13_Capstone_Web_Hotspot.md) |
+
 ### 📡 Embedded Systems & Wireless Engineering
 | Project | Description | Stack |
 |---|---|---|
@@ -57,6 +68,7 @@ I am a robotics scientist, educator, and embedded-systems builder specializing i
 ### 🤖 Autonomous Robotics & STEM Education
 | Project | Description | Stack |
 |---|---|---|
+| [**Cozmo_ESP32_v1.0**](https://github.com/momar82/Cozmo_ESP32_v1.0) | Direct ESP32 Arduino API & Webpage Demo for Anki Cozmo + complete **13 × 90-min STEM Curriculum** (Grade 10 Basic & Grade 11 Advanced) with animated GIFs | `ESP32` `Arduino C++` `Wi-Fi UDP` `BLE` `STEM` |
 | [**RoboSkillsClub**](https://github.com/momar82/RoboSkillsClub) | Interactive Autonomous Mobile Robotics training hub & companion Robot Dashboard for Studica VMX-pi & ROS 2 | `ROS 2` `SLAM` `JavaScript` `Firebase` |
 | [**QSTSS_WRO2024**](https://github.com/momar82/QSTSS_WRO2024) | Qatar Speeder Team (QST) autonomous self-driving vehicle for **WRO Future Engineers** | `Raspberry Pi 5` `360° LiDAR` `ROS 2` `DonkeyCar` |
 | [**micropython-line-follower-pico**](https://github.com/momar82/micropython-line-follower-pico) | Step-by-step STEM curriculum for building an IR line-following & ultrasonic obstacle-avoiding robot | `Raspberry Pi Pico` `MicroPython` `PWM` `I2C LCD` |
