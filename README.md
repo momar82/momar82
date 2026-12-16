@@ -18,7 +18,7 @@
 
 I am a robotics scientist, educator, and embedded-systems builder specializing in **Autonomous Navigation, Simultaneous Localization & Mapping (SLAM / VSLAM), Computer Vision, Healthcare IoT, and Embedded ROS 2 Control Systems**.
 
-- 🤖 **Robotics Educator & Researcher** — creator of [**RoboSkillsClub**](https://github.com/momar82/RoboSkillsClub) (Studica VMX-pi & ROS 2) and [**Cozmo_ESP32_v1.0**](https://github.com/momar82/Cozmo_ESP32_v1.0) (ESP32 Arduino API + 13-lesson high school STEM robotics curriculum).
+- 🤖 **Robotics Educator & Researcher** — creator of [**RDMS_Studica_WorldSkills**](https://github.com/momar82/RDMS_Studica_WorldSkills) (WorldSkills Studica AMR Cockpit, ROS 2 Humble, Python SDK & Interactive Simulator), [**RoboSkillsClub**](https://github.com/momar82/RoboSkillsClub) (Studica VMX-pi & ROS 2), and [**Cozmo_ESP32_v1.0**](https://github.com/momar82/Cozmo_ESP32_v1.0) (ESP32 Arduino API + 13-lesson high school STEM robotics curriculum).
 - 🏎️ **Team Supervisor** for **Qatar Speeder Team (QST)** in the **WRO Future Engineers** autonomous driving challenge.
 - 🩺 **Applied AI & Medical IoT Builder** — turning Raspberry Pi, ESP32, Computer Vision, and low-cost sensors into real-world assistive and medical devices.
 - 📡 **Open-Source Hardware Advocate** — sharing complete, reproducible hardware + firmware repositories under **GNU GPL-3.0**.
@@ -47,7 +47,18 @@ I am a robotics scientist, educator, and embedded-systems builder specializing i
 
 ## 🚀 Featured Open-Source Projects
 
-### ⭐ Latest Flagship Project: [**Cozmo_ESP32_v1.0**](https://github.com/momar82/Cozmo_ESP32_v1.0)
+### ⭐ Latest Flagship Project: [**RDMS_Studica_WorldSkills**](https://github.com/momar82/RDMS_Studica_WorldSkills)
+
+[![RDMS Studica WorldSkills AMR Smart Home & Animated Simulator](https://raw.githubusercontent.com/momar82/RDMS_Studica_WorldSkills/main/docs/media/screenshots/00_smart_home_simulator.png)](https://momar82.github.io/RDMS_Studica_WorldSkills/)
+
+Complete offline-first **Robotics Deployment, Management & Control Platform (`v1.1.0` & `v1.7.0`)** for the **Studica WorldSkills Autonomous Mobile Robot (VMX-pi + Titan Quad + YDLidar X2 + Orbbec Gemini E + ROS 2 Humble)** — built for **Grade 10 & 11 first-time students** and WorldSkills competitors:
+
+| Pillar | What's Included | Direct Links |
+|---|---|---|
+| **🎓 Beginner Cockpit & 9-Tab Pro Console (`v1.1.0` & `v1.7.0`)** | Opens in a clean **Grade 10–11 Clickable Digital Twin Cockpit** with 1-click switch to the full **9-Tab Advanced Pro Console**, live YDLidar X2 radar, Orbbec RGB/Depth/PointCloud, Full VMX GPIO Auto-Test Suite, 19 offline Studica part photos in `?` help popups & Coach Password protection | [Smart Home & Live Simulator](https://momar82.github.io/RDMS_Studica_WorldSkills/) · [Repository](https://github.com/momar82/RDMS_Studica_WorldSkills) · [Download v1.7.0](https://github.com/momar82/RDMS_Studica_WorldSkills/releases/tag/v1.7.0) · [Download v1.1.0](https://github.com/momar82/RDMS_Studica_WorldSkills/releases/tag/v1.1.0) |
+| **🚀 Zero-Internet Deployment, Python SDK & Interactive Tutorials** | Separate `x86_64` laptop + `aarch64` robot offline installers, **VS Code Extension (`.vsix`)**, **`rdms_api` Python SDK**, **4 interactive 60 FPS animated simulations** (Square Drive, 360° LiDAR Avoidance, SLAM Mapping/Nav2, VMX GPIO), plus visual 2-step click guides | [Animated Simulator](https://momar82.github.io/RDMS_Studica_WorldSkills/#simulator) · [Standalone Click Tutorial](https://github.com/momar82/RDMS_Studica_WorldSkills/blob/main/TUTORIAL_STANDALONE_DASHBOARD.md) · [VS Code & Python Tutorial](https://github.com/momar82/RDMS_Studica_WorldSkills/blob/main/TUTORIAL_VSCODE_AND_PYTHON_API.md) · [Python API Guide](https://github.com/momar82/RDMS_Studica_WorldSkills/blob/main/docs/software/PYTHON_API_GUIDE.md) |
+
+### ⭐ Featured Project: [**Cozmo_ESP32_v1.0**](https://github.com/momar82/Cozmo_ESP32_v1.0)
 
 [![Cozmo & ESP32 STEM Curriculum Banner](https://raw.githubusercontent.com/momar82/Cozmo_ESP32_v1.0/main/teaching/media/images/stem_course_banner.png)](https://github.com/momar82/Cozmo_ESP32_v1.0)
 
@@ -68,6 +79,7 @@ Control the original **Anki / DDL Cozmo** directly from a standard **ESP32 (`ESP
 ### 🤖 Autonomous Robotics & STEM Education
 | Project | Description | Stack |
 |---|---|---|
+| [**RDMS_Studica_WorldSkills**](https://github.com/momar82/RDMS_Studica_WorldSkills) | Offline-first **Studica WorldSkills AMR Platform (`v1.1` & `v1.7`)** with default Grade 10–11 Beginner Cockpit, Advanced 9-Tab ROS 2 Console, VS Code Extension, `rdms_api` Python SDK & [Live 60 FPS Simulator](https://momar82.github.io/RDMS_Studica_WorldSkills/) | `ROS 2 Humble` `Python` `FastAPI` `SLAM / VSLAM` `VMX-pi` |
 | [**Cozmo_ESP32_v1.0**](https://github.com/momar82/Cozmo_ESP32_v1.0) | Direct ESP32 Arduino API & Webpage Demo for Anki Cozmo + complete **13 × 90-min STEM Curriculum** (Grade 10 Basic & Grade 11 Advanced) with animated GIFs | `ESP32` `Arduino C++` `Wi-Fi UDP` `BLE` `STEM` |
 | [**RoboSkillsClub**](https://github.com/momar82/RoboSkillsClub) | Interactive Autonomous Mobile Robotics training hub & companion Robot Dashboard for Studica VMX-pi & ROS 2 | `ROS 2` `SLAM` `JavaScript` `Firebase` |
 | [**QSTSS_WRO2024**](https://github.com/momar82/QSTSS_WRO2024) | Qatar Speeder Team (QST) autonomous self-driving vehicle for **WRO Future Engineers** | `Raspberry Pi 5` `360° LiDAR` `ROS 2` `DonkeyCar` |
