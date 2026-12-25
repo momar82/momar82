@@ -18,7 +18,7 @@
 
 I am a robotics scientist, educator, and embedded-systems builder specializing in **Autonomous Navigation, Simultaneous Localization & Mapping (SLAM / VSLAM), Computer Vision, Healthcare IoT, and Embedded ROS 2 Control Systems**.
 
-- 🤖 **Robotics Educator & Researcher** — creator of [**RDMS_Studica_WorldSkills**](https://github.com/momar82/RDMS_Studica_WorldSkills) (WorldSkills Studica AMR Cockpit, ROS 2 Humble, Python SDK & Interactive Simulator), [**RoboSkillsClub**](https://github.com/momar82/RoboSkillsClub) (Studica VMX-pi & ROS 2), and [**Cozmo_ESP32_v1.0**](https://github.com/momar82/Cozmo_ESP32_v1.0) (ESP32 Arduino API + 13-lesson high school STEM robotics curriculum).
+- 🤖 **Robotics Educator & Researcher** — creator of [**RDMS_Studica_WorldSkills**](https://github.com/momar82/RDMS_Studica_WorldSkills) (WorldSkills Studica AMR Cockpit, ROS 2 Humble, Python SDK & Interactive Simulator), [**StudicaForge Studio V0.2 / RoboSkillsClub**](https://github.com/momar82/RoboSkillsClub) (Unified VS Code Robotics Studio, 9 3D CAD Robots & Kit 70211), and [**Cozmo_ESP32_v1.0**](https://github.com/momar82/Cozmo_ESP32_v1.0) (ESP32 Arduino API + 13-lesson high school STEM robotics curriculum).
 - 🏎️ **Team Supervisor** for **Qatar Speeder Team (QST)** in the **WRO Future Engineers** autonomous driving challenge.
 - 🩺 **Applied AI & Medical IoT Builder** — turning Raspberry Pi, ESP32, Computer Vision, and low-cost sensors into real-world assistive and medical devices.
 - 📡 **Open-Source Hardware Advocate** — sharing complete, reproducible hardware + firmware repositories under **GNU GPL-3.0**.
@@ -47,7 +47,18 @@ I am a robotics scientist, educator, and embedded-systems builder specializing i
 
 ## 🚀 Featured Open-Source Projects
 
-### ⭐ Latest Flagship Project: [**RDMS_Studica_WorldSkills**](https://github.com/momar82/RDMS_Studica_WorldSkills)
+### ⭐ Latest Flagship Project: [**StudicaForge Studio V0.2 (`RoboSkillsClub`)**](https://github.com/momar82/RoboSkillsClub)
+
+[![StudicaForge Studio V0.2 — 9 Studica CAD Robots & VS Code Studio](https://raw.githubusercontent.com/momar82/RoboSkillsClub/main/docs/tutorials/images/usage_screen_01.png)](https://momar82.github.io/RoboSkillsClub/)
+
+Unified **VS Code Robotics Studio (`v0.2.0`)** for the **WorldSkills Autonomous Mobile Robotics FULL Collection (Studica Kit 70211)** — combining **all 9 imported Studica CAD robots** into offline interactive 3D WebGL building manuals, a Robot-First Kit 70211 & Custom Hardware Configurator, zero-internet VMX2 deployment, SLAM/Nav2/VSLAM, and the `studicaforge_api` Python SDK:
+
+| Pillar | What's Included | Direct Links |
+|---|---|---|
+| **🛠️ 9 Interactive 3D Robot Building Manuals** | Offline WebGL CAD manuals for **WS Base Mecanum**, **Diff Drive All-Terrain**, **Diff Drive Regular Wheel**, **X-Drive Omni**, **Bordeaux Training Robot**, **Studica Basic AMR**, and **Drive Train Frames 1–3** with animated sub-steps, CAD feature edges & searchable Kit 70211 BOM (141 items) | [Interactive Home Page](https://momar82.github.io/RoboSkillsClub/) · [Repository](https://github.com/momar82/RoboSkillsClub) · [Download VSIX v0.2.0](https://github.com/momar82/RoboSkillsClub/raw/main/release/studicaforge-studio-0.2.0.vsix) |
+| **⚙️ Robot-First Selector, Kit 70211 Config & 2-Step Tutorials** | Pick any of the 9 robots (or **Custom Robot**) to auto-preset kinematics, all 5 Maverick DC motors, 5 wheel types, bevel/spur/belt/chain gears, dual T-Mini LiDARs, 3D camera & GPIO — plus **12 visual 2-step-per-screen tutorials** for VS Code installation, building, laptop/robot setup & all software functions | [VS Code Install Tutorial](https://github.com/momar82/RoboSkillsClub/blob/main/docs/tutorials/INSTALL_VSCODE_TUTORIAL.md) · [Complete User Guide & All Functions](https://github.com/momar82/RoboSkillsClub/blob/main/docs/tutorials/USER_GUIDE_TUTORIAL.md) |
+
+### 🏆 Flagship Companion: [**RDMS_Studica_WorldSkills**](https://github.com/momar82/RDMS_Studica_WorldSkills)
 
 [![RDMS Studica WorldSkills AMR Smart Home & Animated Simulator](https://raw.githubusercontent.com/momar82/RDMS_Studica_WorldSkills/main/docs/media/screenshots/00_smart_home_simulator.png)](https://momar82.github.io/RDMS_Studica_WorldSkills/)
 
@@ -81,7 +92,7 @@ Control the original **Anki / DDL Cozmo** directly from a standard **ESP32 (`ESP
 |---|---|---|
 | [**RDMS_Studica_WorldSkills**](https://github.com/momar82/RDMS_Studica_WorldSkills) | Offline-first **Studica WorldSkills AMR Platform (`v1.1` & `v1.7`)** with default Grade 10–11 Beginner Cockpit, Advanced 9-Tab ROS 2 Console, VS Code Extension, `rdms_api` Python SDK & [Live 60 FPS Simulator](https://momar82.github.io/RDMS_Studica_WorldSkills/) | `ROS 2 Humble` `Python` `FastAPI` `SLAM / VSLAM` `VMX-pi` |
 | [**Cozmo_ESP32_v1.0**](https://github.com/momar82/Cozmo_ESP32_v1.0) | Direct ESP32 Arduino API & Webpage Demo for Anki Cozmo + complete **13 × 90-min STEM Curriculum** (Grade 10 Basic & Grade 11 Advanced) with animated GIFs | `ESP32` `Arduino C++` `Wi-Fi UDP` `BLE` `STEM` |
-| [**RoboSkillsClub**](https://github.com/momar82/RoboSkillsClub) | Interactive Autonomous Mobile Robotics training hub & companion Robot Dashboard for Studica VMX-pi & ROS 2 | `ROS 2` `SLAM` `JavaScript` `Firebase` |
+| [**RoboSkillsClub (StudicaForge Studio V0.2)**](https://github.com/momar82/RoboSkillsClub) | Unified VS Code Robotics Studio for Studica Kit 70211: **9 Interactive 3D CAD Robot Manuals**, Robot-First Kit/Custom Configurator, 2-Step Illustrated Tutorials, Zero-Internet VMX2 Deploy & [Live Home Page](https://momar82.github.io/RoboSkillsClub/) | `VS Code` `ROS 2 Humble` `WebGL 3D` `Python` `Kit 70211` |
 | [**QSTSS_WRO2024**](https://github.com/momar82/QSTSS_WRO2024) | Qatar Speeder Team (QST) autonomous self-driving vehicle for **WRO Future Engineers** | `Raspberry Pi 5` `360° LiDAR` `ROS 2` `DonkeyCar` |
 | [**micropython-line-follower-pico**](https://github.com/momar82/micropython-line-follower-pico) | Step-by-step STEM curriculum for building an IR line-following & ultrasonic obstacle-avoiding robot | `Raspberry Pi Pico` `MicroPython` `PWM` `I2C LCD` |
 | [**LARIN**](https://github.com/momar82/LARIN) | *Learning Active Robotics in NoteBook* — a tangible programming language for intuitive robot control | `Robotics` `Tangible Programming` `Education` |
