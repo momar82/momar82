@@ -49,7 +49,7 @@ I am a robotics scientist, educator, and embedded-systems builder specializing i
 
 ### ⭐ Latest Highlight: [**MKR1000 Controlling Cozmo — 3D-Printed RC Remote, `CozmoEasy` API & AI Vision (`Cozmo_ESP32_v1.0` v1.2)**](https://momar82.github.io/Cozmo_ESP32_v1.0/)
 
-[![MKR1000 Controlling Cozmo — 3D-Printed Handheld RC Remote & CozmoEasy Library](https://raw.githubusercontent.com/momar82/Cozmo_ESP32_v1.0/main/docs/images/rc_remote/remote_hero_render.png)](https://momar82.github.io/Cozmo_ESP32_v1.0/)
+[![MKR1000 & ESP32 Controlling Cozmo — 3D-Printed Handheld RC Remote & CozmoEasy Library](https://raw.githubusercontent.com/momar82/Cozmo_ESP32_v1.0/main/docs/images/rc_remote/cozmo_mkr1000_esp32_rc_hero.png)](https://momar82.github.io/Cozmo_ESP32_v1.0/)
 
 Control the original **Anki / DDL Cozmo** directly from an **Arduino MKR1000** (plus **10+ compatible Arduino Wi-Fi boards** & **ESP32**) — no phone app or cloud required. Now expanded with a complete **cordless 3D-printed handheld RC Remote kit**, **Onshape CAD**, **safe wiring**, **6 coding lessons**, the **8-line `CozmoEasy` library**, and a **USB-Serial AI Vision Web Tester**:
 
